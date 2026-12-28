@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <style>html.locale-pending body{visibility:hidden!important}</style>
+  <script src="locale-preload.js"></script>
+  <title>Gemini Conversation Exporter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <img class="brand-icon" src="icons/icon-32.png" alt="Gemini Exporter" data-i18n-alt="iconAlt">
+      <div class="brand-copy">
+        <h1>Gemini Exporter</h1>
+        <p data-i18n="subtitle">Локален експорт на разговори</p>
+      </div>
+      <span class="version" id="version">v0.3.15</span>
+    </header>
+
+    <p class="intro" data-i18n="intro">Експортирай текущия разговор в самостоятелен HTML, PDF или Word. Таблиците, формулите и генерираните изображения се обработват от един и същ заснет разговор. Gemini Thinking не се включва.</p>
+
+    <div class="notice"><span class="notice-mark" aria-hidden="true">i</span><div><strong data-i18n="noticeTitle">Преди експорта</strong><br><span data-i18n="noticeBody">Отвори желания разговор в Gemini и зареди всички съобщения, които искаш да включиш. В експорта автоматично ще има връзка към оригиналния разговор и към HTML Preview, когато е открит.</span></div></div>
+
+    <div id="state" class="state" role="status" aria-live="polite">
+      <span class="state-dot" aria-hidden="true"></span>
+      <div><strong id="stateTitle" data-i18n="stateWaitingTitle">Очаквам заснемане</strong><p id="stateText" data-i18n="stateWaitingText">Започни със стъпка 1.</p></div>
+    </div>
+
+    <section class="step">
+      <div class="step-heading"><span class="number" aria-hidden="true">1</span><div><h2 data-i18n="captureHeading">Заснеми разговора</h2><p data-i18n="captureDescription">Ще бъдат включени съобщенията, които вече са заредени в Gemini.</p></div></div>
+      <button id="capture" type="button" data-i18n="captureButton" data-i18n-aria-label="captureButton">Заснеми текущия разговор</button>
+      <div id="captureSummary" class="summary" data-i18n="captureSummaryEmpty">Все още няма заснет разговор.</div>
+    </section>
+
+    <section class="step">
+      <div class="step-heading"><span class="number" aria-hidden="true">2</span><div><h2 data-i18n="exportHeading">Експортирай</h2><p data-i18n="exportDescription">Избери желания формат.</p></div></div>
+      <div class="format-grid">
+        <button id="build" class="format-button" type="button" disabled><span class="format-tag">HTML</span><span class="format-desc" data-i18n="htmlDescription">Един самостоятелен файл с връзка към оригиналния Gemini HTML Preview</span></button>
+        <button id="pdf" class="format-button" type="button" disabled><span class="format-tag">PDF</span><span class="format-desc" data-i18n="pdfDescription">Печат / Save to PDF</span></button>
+        <button id="docx" class="format-button" type="button" disabled><span class="format-tag">WORD · DOCX</span><span class="format-desc" data-i18n="docxDescription">Редактируеми математически формули</span></button>
+      </div>
+    </section>
+
+    <details class="tech"><summary data-i18n="diagnosticsHeading">Техническа диагностика (само при проблем)</summary>
+      <p class="diagnostic-note" data-i18n="diagnosticNote">Пълният диагностичен лог съдържа заснемането и отделни секции за HTML, PDF и DOCX (само за форматите, които действително са използвани). Не записва текста на разговора, пълните URL адреси, имена на файлове или съдържанието на файловете.</p>
+      <button id="downloadDiagnostic" class="secondary diagnostic-download" type="button" disabled data-i18n="downloadDiagnostic">Изтегли пълния диагностичен лог (JSON)</button>
+      <pre id="result">{
+  "schema": "gemini-exporter-diagnostic@1",
+  "result": "WAITING_FOR_CAPTURE"
+}</pre>
+    </details>
+    <footer><span data-i18n="footerLocal">Локална обработка · Без телеметрия</span><span data-i18n="footerFormats">HTML · PDF · DOCX</span></footer>
+  </main>
+  <script src="build-meta.js"></script>
+  <script src="locale.js"></script>
+  <script src="math-engine.js"></script>
+  <script src="docx.js"></script>
+  <script src="export.js"></script>
+</body>
+</html>

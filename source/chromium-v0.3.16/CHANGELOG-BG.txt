@@ -1,0 +1,116 @@
+Gemini Conversation Exporter v0.3.16 — Chromium/Vivaldi locale resolution fix
+- Поправен е конкретният Vivaldi проблем: диагностиката показа `chrome.i18n.getUILanguage() = bg`, докато `navigator.language`, `navigator.languages[0]` и първият Accept Language са `en`.
+- Chromium вече избира първо `navigator.language`, после `navigator.languages[0]`; `chrome.i18n.getUILanguage()` остава резервен източник. Това предотвратява неправилното българско меню при английски Vivaldi интерфейс.
+- Firefox запазва непроменената логика от v0.3.15: `browser.i18n.getUILanguage()` остава първи приоритет.
+- Останалите резервни източници, английският fallback, HTML/DOCX имената и `conflictAction=overwrite` са запазени.
+- Capture, HTML/PDF/DOCX pipeline, Preview navigation, account routing, DOCX/OMML и PDF pipeline не са променяни.
+
+Gemini Conversation Exporter v0.3.15 — поправка на езика и имената на файловете
+- И Firefox, и Chromium избират BG/EN според действителния език на интерфейса на браузъра чрез browser.i18n/chrome.i18n.getUILanguage().
+- navigator.language и navigator.languages[0] са резервни източници; getAcceptLanguages() не надделява над browser UI locale.
+- HTML и DOCX използват conflictAction=overwrite, за да запазят точните имена gemini-conversation-export.html и gemini-conversation-export.docx вместо браузърът да добавя (1), когато отчете конфликт.
+- Save As остава включен. Ако на избраното място вече има файл със същото име, той може да бъде заменен; запази стария под друго име, ако искаш да го съхраниш.
+- Диагностичните JSON файлове запазват timestamp име и conflictAction=uniquify.
+- PDF pipeline, HTML/DOCX съдържанието, Preview навигацията, Google account route и DOCX/OMML механизмите не са променяни.
+
+Gemini Conversation Exporter v0.3.13 — автоматично BG/EN за двата browser build target-а
+- Добавен е общ locale engine за Firefox и Chromium. Езикът се взема първо от navigator.language (основния предпочитан език на браузъра); browser.i18n.getUILanguage() / chrome.i18n.getUILanguage() е резервен източник.
+- `bg` / `bg-*` / `bg_BG` избира български; `en` / `en-*` избира английски; останалите езици използват английски fallback.
+- Локализирани са popup менюто, помощните download/print страници, capture/export статусите, Preview навигационните съобщения, accessibility alt/aria етикетите, диагностичните надписи и DOCX fallback текстовете.
+- Експортираният HTML получава `lang=bg` или `lang=en`; DOCX задава съответно `bg-BG` или `en-US`; PDF наследява езика от HTML документа.
+- Диагностичният JSON съдържа `environment.uiLocale`, избрания езиков източник и безопасните language identifiers. Не се добавя ръчен switch или постоянен override.
+- Export форматите и навигационната логика не се променят по предназначение; старите регресионни тестове се изпълняват заедно с новите locale тестове.
+
+Gemini Conversation Exporter v0.3.11 (Chromium)
+- Поправена е навигацията към HTML Preview: content script прихваща еднократния marker още при document_start.
+- При отваряне първо превърта към съобщението, за да задейства lazy mounting на inline-preview, след което търси и маркира самия Preview.
+- Добавена е privacy-safe диагностика за резултата от Preview jump (без URL адреси, текст, cookies, токени или файлови данни).
+- HTML, PDF и DOCX експортните механизми не са променяни.
+
+Gemini Conversation Exporter v0.3.7 — no original-file picker + reliable popup state
+
+- Премахнато е изцяло изискването потребителят да избира локално оригиналния HTML файл от Downloads.
+- Премахнати са file picker-ът, byte-for-byte payload embedding, локалният companion HTML download и зависимостите към тях.
+- HTML/PDF/DOCX съдържат връзка към оригиналния Gemini разговор и, когато е засечено inline-preview/web-preview съобщение, отделна връзка, която отваря разговора при този HTML Preview.
+- HTML Preview не се представя като прикачен файл в експорта; това е навигационна връзка към оригиналния източник в Gemini.
+- Премахната е IndexedDB persistence, която във Firefox доведе до грешката „A mutation operation was attempted on a database that did not allow mutations.“
+- Popup състоянието се записва чрез browser.storage.local; добавено е unlimitedStorage, за да не се губи transcript при затваряне на менюто. Запазването е локално и с 24-часов срок.
+- При отваряне в друг разговор не се зарежда тихомълком предишният transcript.
+- PDF продължава да отваря само временен print-result tab; самото exporter UI остава в popup менюто. DOCX се изтегля директно.
+- ZIP експортът остава премахнат. Gemini не включва comment blocks/controls.
+- Защитени са transcript capture, Thinking exclusion, figures, PDF MathML и DOCX OMML/таблици/изображения/2×2 gallery pagination.
+
+Gemini Conversation Exporter v0.3.6 — popup menu + standalone HTML (оттеглена)
+
+- Експортният workflow беше преместен в popup менюто и ZIP експортът беше премахнат.
+- Въведено беше неправилно задължително избиране на оригиналния Gemini HTML файл и IndexedDB persistence; тези решения са премахнати във v0.3.7 след реалния Firefox тест на v0.3.6, който показа тези проблеми.
+
+Gemini Conversation Exporter v0.3.5 — Claude-style UI redesign
+
+- Popup и експортната страница бяха преработени с обща визуална система по Claude v0.1.22.
+- Това беше преходен дизайн билд; v0.3.6 премахва отделната exporter страница и интегрира workflow в popup.
+
+Gemini Conversation Exporter v0.3.4 — DOCX gallery cell sizing and pagination fix
+
+- DOCX изображенията в таблици вече се мащабират спрямо реалната използваема ширина на клетката (включително colSpan), а не спрямо цялата страница. Запазват се пропорциите и общият максимален размер за съдържанието.
+- Галерия 2×2 с четири изображения се поставя в неделим външен ред, така че цялото каре да се премести на следващата страница, вместо да се разцепва.
+- Заглавният ред на такава галерия не се маркира като повтарящ се Word table header. Обикновеният header ред на текстовите таблици остава непроменен.
+- Последният непосредствен абзац/надпис преди галерията се държи заедно с нея.
+- HTML, PDF, Gemini capture, asset extraction и math pipeline не са променяни.
+
+Gemini Conversation Exporter — CHANGELOG
+
+v0.3.3 — връзка към Gemini точно при HTML preview
+- Добавена е връзка „Отвори Gemini при HTML файла“.
+- Записва се индексът на съобщението, съдържащо inline-preview/web-preview.
+- При отваряне content script-ът премахва еднократните extension query параметри и превърта до preview съобщението.
+- Добавено е кратко визуално маркиране на намерения preview и резервно поведение към самото съобщение.
+- Не се използва недокументиран или измислен native Gemini message URL.
+- HTML/PDF/DOCX рендерерите, MathML/OMML и Thinking exclusion не са променяни.
+
+GEMINI CONVERSATION EXPORTER — ИСТОРИЯ НА ПРОМЕНИТЕ
+
+v0.3.2 — PDF audit fix, ясни HTML връзки и подобрен интерфейс
+- PDF: обработват се само реалните KaTeX/MathJax корени, а не външните .math-block обвивки. Това отстранява двойното броене и фалшивото pdf-math-conversion-audit-mismatch.
+- PDF: при евентуален отказ отчетът и статусът показват броя реални формули, MathML конверсии, SVG fallback-и и липсващи/невалидни snapshot-и.
+- HTML/PDF/DOCX: отделна връзка към оригиналния Gemini разговор, когато каноничният HTTPS URL е наличен.
+- HTML/PDF/DOCX: отделна, ясно обозначена връзка към локалното HTML копие. Не се представя локалният файл като публичен Gemini URL.
+- UI: експортът е подреден в три ясни стъпки; техническата диагностика е скрита по подразбиране.
+- DOCX: запазена е редактираната OMML реализация от v0.3.1.
+- Thinking остава изключен.
+
+Забележка: v0.3.2 беше тестова сборка; v0.3.3 добавя автоматично позициониране към HTML preview съобщението.
+
+v0.3.8 — Надеждно изтегляне на HTML и DOCX
+- Поправено е предаването на HTML и DOCX файловете: popup менюто вече не създава Blob URL, който може да стане невалиден при автоматичното затваряне на popup-а.
+- Добавена е временна неактивна помощна extension страница за изтегляне. Тя възстановява файла от локално съхранени байтове, подава го към Firefox Downloads и се затваря след завършване.
+- HTML и DOCX файловете продължават да се генерират от същото меню; помощната страница не е интерфейс за експорт и не взема фокуса.
+- Резултатът от последното изтегляне се записва в browser.storage.local и се показва при следващо отваряне на менюто.
+- PDF print flow, DOCX engine, math engine, transcript capture, preview resolver и UI са запазени.
+- Добавени са тестове за handoff-а, живота на Blob URL, почистването на временните данни и затварянето на помощната страница.
+
+
+v0.3.9 — Пълен диагностичен лог и нова икона
+- Добавен е единен пълен JSON лог за последното заснемане и последните експорти по формати.
+- В секцията „Техническа диагностика“ вече се показва цялата структурирана информация, а не само последното кратко съобщение.
+- Добавен е бутон за изтегляне на пълния диагностичен лог като JSON файл.
+- Логът има отделни секции HTML/PDF/DOCX само за действително използваните формати; включва метрики, времена и статус на изтеглянето.
+- Логът е privacy-safe: не записва разговорен текст, пълни URL адреси, имена на файлове, файлови байтове, токени или cookies.
+- Добавена е собствена икона за браузърното разширение в 16/32/48/96/128 px.
+- Експортните механизми не са променяни функционално.
+
+CHROMIUM BUILD — v0.3.9
+- Добавен е отделен Chromium пакет за Brave и Vivaldi.
+- Премахнати са Firefox-only manifest metadata и Firefox-specific текстове в download UI.
+- Минималната версия е Chromium 99 за използваните Promise API в Manifest V3.
+- Експортният engine, пълният диагностичен JSON и собствената икона са запазени.
+- Реалните тестове в Brave и Vivaldi предстоят.
+
+
+v0.3.11 — Chromium HTML Preview навигация и account portability
+- Preview detection вече преминава през отворени Shadow DOM roots; включени са Gemini inline/web/artifact preview hosts, preview iframes и семантични data-testid/aria-label/class кандидати.
+- Добавени са privacy-safe previewDetection метрики в capture диагностиката: брой сканирани съобщения, кандидати, отворени shadow roots и избран тип елемент. Не се записват URL адреси или текст от разговори.
+- Jump-to-preview използва същото deep DOM търсене и изчаква до 30 секунди за визуализиране. При липса на отделен Preview елемент маркира контейнерното съобщение без да твърди, че е намерен самият файл.
+- Експортните URL адреси вече премахват Google account-slot сегментите `/u/N` и `?authuser=N`, защото те са локални за браузърния профил и могат да предизвикат вход в грешен акаунт при отваряне в друг браузър. Conversation ID в `/app/...` се запазва.
+- В документацията е уточнено, че обикновените HTTPS линкове отварят браузъра по подразбиране на операционната система; файлът не може сам да избере Vivaldi/Brave.
+- PDF/DOCX/HTML engines остават функционално непроменени.

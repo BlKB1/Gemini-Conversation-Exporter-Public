@@ -1,0 +1,570 @@
+{
+  "schema": "exporter-public-source-tree-manifest-v1",
+  "script_version": 1,
+  "project": "gemini",
+  "accepted_versions": "Firefox 0.3.15; Chromium 0.3.16",
+  "source_commit": "e80643fd2c887b1bd29f84710e64828af3f71a2d",
+  "file_count_excluding_manifest": 112,
+  "files": [
+    {
+      "path": ".git/HEAD",
+      "size_bytes": 21,
+      "sha256": "28d25bf82af4c0e2b72f50959b2beb859e3e60b9630a5e8c603dad4ddb2b6e80"
+    },
+    {
+      "path": ".git/config",
+      "size_bytes": 291,
+      "sha256": "287ac3832bb53fadcc7f8c81c5b6669153a8e844eb5f46d8f72319b6c7659605"
+    },
+    {
+      "path": ".git/description",
+      "size_bytes": 73,
+      "sha256": "85ab6c163d43a17ea9cf7788308bca1466f1b0a8d1cc92e26e9bf63da4062aee"
+    },
+    {
+      "path": ".git/hooks/applypatch-msg.sample",
+      "size_bytes": 478,
+      "sha256": "0223497a0b8b033aa58a3a521b8629869386cf7ab0e2f101963d328aa62193f7"
+    },
+    {
+      "path": ".git/hooks/commit-msg.sample",
+      "size_bytes": 896,
+      "sha256": "1f74d5e9292979b573ebd59741d46cb93ff391acdd083d340b94370753d92437"
+    },
+    {
+      "path": ".git/hooks/fsmonitor-watchman.sample",
+      "size_bytes": 4726,
+      "sha256": "e0549964e93897b519bd8e333c037e51fff0f88ba13e086a331592bf801fa1d0"
+    },
+    {
+      "path": ".git/hooks/post-update.sample",
+      "size_bytes": 189,
+      "sha256": "81765af2daef323061dcbc5e61fc16481cb74b3bac9ad8a174b186523586f6c5"
+    },
+    {
+      "path": ".git/hooks/pre-applypatch.sample",
+      "size_bytes": 424,
+      "sha256": "e15c5b469ea3e0a695bea6f2c82bcf8e62821074939ddd85b77e0007ff165475"
+    },
+    {
+      "path": ".git/hooks/pre-commit.sample",
+      "size_bytes": 1649,
+      "sha256": "57185b7b9f05239d7ab52db045f5b89eb31348d7b2177eab214f5eb872e1971b"
+    },
+    {
+      "path": ".git/hooks/pre-merge-commit.sample",
+      "size_bytes": 416,
+      "sha256": "d3825a70337940ebbd0a5c072984e13245920cdf8898bd225c8d27a6dfc9cb53"
+    },
+    {
+      "path": ".git/hooks/pre-push.sample",
+      "size_bytes": 1374,
+      "sha256": "ecce9c7e04d3f5dd9d8ada81753dd1d549a9634b26770042b58dda00217d086a"
+    },
+    {
+      "path": ".git/hooks/pre-rebase.sample",
+      "size_bytes": 4898,
+      "sha256": "4febce867790052338076f4e66cc47efb14879d18097d1d61c8261859eaaa7b3"
+    },
+    {
+      "path": ".git/hooks/pre-receive.sample",
+      "size_bytes": 544,
+      "sha256": "a4c3d2b9c7bb3fd8d1441c31bd4ee71a595d66b44fcf49ddb310252320169989"
+    },
+    {
+      "path": ".git/hooks/prepare-commit-msg.sample",
+      "size_bytes": 1492,
+      "sha256": "e9ddcaa4189fddd25ed97fc8c789eca7b6ca16390b2392ae3276f0c8e1aa4619"
+    },
+    {
+      "path": ".git/hooks/push-to-checkout.sample",
+      "size_bytes": 2783,
+      "sha256": "a53d0741798b287c6dd7afa64aee473f305e65d3f49463bb9d7408ec3b12bf5f"
+    },
+    {
+      "path": ".git/hooks/sendemail-validate.sample",
+      "size_bytes": 2308,
+      "sha256": "44ebfc923dc5466bc009602f0ecf067b9c65459abfe8868ddc49b78e6ced7a92"
+    },
+    {
+      "path": ".git/hooks/update.sample",
+      "size_bytes": 3650,
+      "sha256": "8d5f2fa83e103cf08b57eaa67521df9194f45cbdbcb37da52ad586097a14d106"
+    },
+    {
+      "path": ".git/index",
+      "size_bytes": 137,
+      "sha256": "15160b1f2d063bd18ec7a6b1fba6cd6da233f406906974c86047ff2dda4851ff"
+    },
+    {
+      "path": ".git/info/exclude",
+      "size_bytes": 240,
+      "sha256": "6671fe83b7a07c8932ee89164d1f2793b2318058eb8b98dc5c06ee0a5a3b0ec1"
+    },
+    {
+      "path": ".git/logs/HEAD",
+      "size_bytes": 208,
+      "sha256": "e6511f91136adf5862c5fc743451e4eb22b041a71291d3fe7ddf1755f3c1f1f1"
+    },
+    {
+      "path": ".git/logs/refs/heads/main",
+      "size_bytes": 208,
+      "sha256": "e6511f91136adf5862c5fc743451e4eb22b041a71291d3fe7ddf1755f3c1f1f1"
+    },
+    {
+      "path": ".git/objects/pack/pack-283a72e6fd676e8dc55782882a7719df3644aa5d.idx",
+      "size_bytes": 1156,
+      "sha256": "b2f175a5fad643d76def1bd638a5511df7419d92eb1d51451910713281a37c01"
+    },
+    {
+      "path": ".git/objects/pack/pack-283a72e6fd676e8dc55782882a7719df3644aa5d.pack",
+      "size_bytes": 1016,
+      "sha256": "7615c5df0fd26c2093d20df45ec135083e4ea708fe56ce36129c6bd71673b6a1"
+    },
+    {
+      "path": ".git/objects/pack/pack-283a72e6fd676e8dc55782882a7719df3644aa5d.rev",
+      "size_bytes": 64,
+      "sha256": "107faf3e706b8e432fa61163c5e11f5c98c6d805bd6b35e0540308312c7f5a24"
+    },
+    {
+      "path": ".git/packed-refs",
+      "size_bytes": 112,
+      "sha256": "0cc2850e34ea946e5128c5c58f7cc64816b46b9dfb22035bcdcd28893d2a32b0"
+    },
+    {
+      "path": ".git/refs/heads/main",
+      "size_bytes": 41,
+      "sha256": "b0e8cdf493d084e4180f80703ee4f47aade8e0322351b91853fc09ecdd28f058"
+    },
+    {
+      "path": ".git/shallow",
+      "size_bytes": 41,
+      "sha256": "b0e8cdf493d084e4180f80703ee4f47aade8e0322351b91853fc09ecdd28f058"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size_bytes": 738,
+      "sha256": "b5d0db11b7cb3c4b9d90b1f4dcf1dadfaf3a39bf2b872539a4ddafda145acf88"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size_bytes": 754,
+      "sha256": "7677d71f30fc9537de3e731f0188b7e32d1335a4db3dd54e1af73e3c1011e4bc"
+    },
+    {
+      "path": "CONTRIBUTORS.md",
+      "size_bytes": 1943,
+      "sha256": "4a8cfcc1fca34c622a2746e3a5b8715d2c4b6538eb20b94efb5a89bb59809bc8"
+    },
+    {
+      "path": "LICENSE",
+      "size_bytes": 1093,
+      "sha256": "f72359fe52c9241f137867bf8b2b661077003287f216358affd7b4aaad76122f"
+    },
+    {
+      "path": "LICENSE-STATUS.md",
+      "size_bytes": 525,
+      "sha256": "7e25719a29fe6feb1182433c23a44b55ebffb74667420aa5b75d7cfa4f2fb993"
+    },
+    {
+      "path": "README-BG.md",
+      "size_bytes": 3713,
+      "sha256": "b62f5391a22a302c0ec1516cfcd8319d5e4605d855f3e0e1a17aff29e5c85415"
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 4402,
+      "sha256": "4ef80b6afb20a22772928207dd68f2b428211903009d129506ec58c50d79c497"
+    },
+    {
+      "path": "RELEASES.md",
+      "size_bytes": 684,
+      "sha256": "e05bd5e54d3e9a73a0366ab978666f4ac765673d05c2a2ef1a97d2b4df5355bb"
+    },
+    {
+      "path": "SOURCE-TREE.md",
+      "size_bytes": 704,
+      "sha256": "bc5de4abe331bfc80cad2460d8e8182568fbe09eeedc5c390d66353181c4eed6"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "size_bytes": 1112,
+      "sha256": "3de9b16bf68057801162a47ca1a867da7d296f96209160786f17b475acb7341e"
+    },
+    {
+      "path": "assets/profile-avatar.jpg",
+      "size_bytes": 27349,
+      "sha256": "9005b7f0dba50ea03d92f9ae38756be787cda3ae4f021ab2a450b9bdca678455"
+    },
+    {
+      "path": "assets/profile-avatar.svg",
+      "size_bytes": 2594,
+      "sha256": "bd2df61dbe8b019483549f2005d06f1d367cbb3e68bc2d67f9d052b3e97a8380"
+    },
+    {
+      "path": "source/chromium-v0.3.16/CHANGELOG-BG.txt",
+      "size_bytes": 16323,
+      "sha256": "c8e5ae9833dfa475d228fb5d445c67a858a02e72152f8cc65945a2615499d0e7"
+    },
+    {
+      "path": "source/chromium-v0.3.16/CHANGELOG-EN.txt",
+      "size_bytes": 2766,
+      "sha256": "378ea1106961280b262b42caba0c1f13beeed405064c353706b9db4b99c7d738"
+    },
+    {
+      "path": "source/chromium-v0.3.16/LICENSE",
+      "size_bytes": 1093,
+      "sha256": "b84ddb2ad7b392997565bab769f8173dc98f68a4e5ca347499e2c2c7f552e7e2"
+    },
+    {
+      "path": "source/chromium-v0.3.16/README-BG.txt",
+      "size_bytes": 6668,
+      "sha256": "0e7592c0fe26518538f2cd62137d1dfb75ab69d0acf53259f3dd1beb7dd8b095"
+    },
+    {
+      "path": "source/chromium-v0.3.16/README-EN.txt",
+      "size_bytes": 4769,
+      "sha256": "83920b989a519ea62120a43b259db78ba98d695257273ad193948b9a9e5e80a3"
+    },
+    {
+      "path": "source/chromium-v0.3.16/THIRD_PARTY_NOTICES.md",
+      "size_bytes": 1731,
+      "sha256": "3f05023fae54aeb358b74105f086b213c8089ad0300a968097985c75ebdc5044"
+    },
+    {
+      "path": "source/chromium-v0.3.16/_locales/bg/messages.json",
+      "size_bytes": 397,
+      "sha256": "66c7adf167cc6d8079493d1f1ff8e99e30ad5458d8cc2c561a1c4b2fc838d5b5"
+    },
+    {
+      "path": "source/chromium-v0.3.16/_locales/en/messages.json",
+      "size_bytes": 319,
+      "sha256": "f41187a00f898903f1f719466ab71cfd9e05342fdc7c088d3e5dbd155de21af3"
+    },
+    {
+      "path": "source/chromium-v0.3.16/build-meta.js",
+      "size_bytes": 137,
+      "sha256": "82b6b5fd2fe9c35d76c904c14ae6c58249b3e61fec77a0b50f32c6777d7a19fb"
+    },
+    {
+      "path": "source/chromium-v0.3.16/content.js",
+      "size_bytes": 47513,
+      "sha256": "247bd47e386c6efa5df3f54dbffd5ca33e0d2144ff173bb4c07b5c2b73376878"
+    },
+    {
+      "path": "source/chromium-v0.3.16/docx.js",
+      "size_bytes": 64984,
+      "sha256": "9cabfc02330171287a75afad7c8ccb8c3ecb4131fe6020e8d60f1e5409a2937e"
+    },
+    {
+      "path": "source/chromium-v0.3.16/download.html",
+      "size_bytes": 1029,
+      "sha256": "917a67fdadd1aeefb418961034a1aac1ec85491743bd59ed66e175c081954414"
+    },
+    {
+      "path": "source/chromium-v0.3.16/download.js",
+      "size_bytes": 6178,
+      "sha256": "f53a324aa0bcee7a40019477dd6ee3b634d1771644953729c315844e736bae96"
+    },
+    {
+      "path": "source/chromium-v0.3.16/export.js",
+      "size_bytes": 37212,
+      "sha256": "ba044d3efb0833b4e9778be25e8404b7621087d59b9521d11967608faea4c00e"
+    },
+    {
+      "path": "source/chromium-v0.3.16/icons/icon-128.png",
+      "size_bytes": 17572,
+      "sha256": "e26e13cb7bf15cfe96d8f707ac51b7e55fd59fb223d670e5ef856388aa50d81c"
+    },
+    {
+      "path": "source/chromium-v0.3.16/icons/icon-16.png",
+      "size_bytes": 728,
+      "sha256": "af52009169b5bec65c5be05f80697a614e90a2ab405c3b50a16408d58a5fdf03"
+    },
+    {
+      "path": "source/chromium-v0.3.16/icons/icon-32.png",
+      "size_bytes": 2138,
+      "sha256": "0191b076105d6348677715e916151394983ee28d89b6ee546e7db02bcb485f85"
+    },
+    {
+      "path": "source/chromium-v0.3.16/icons/icon-48.png",
+      "size_bytes": 3941,
+      "sha256": "ed8ff3068b6be936ca26aed270babaf1febe148d7d250d11be2f32a61dfdb0d6"
+    },
+    {
+      "path": "source/chromium-v0.3.16/icons/icon-96.png",
+      "size_bytes": 11276,
+      "sha256": "94cf342f9a965fb807dd31c1a0011932876a88388b0805d68ec1e49c2ea3049f"
+    },
+    {
+      "path": "source/chromium-v0.3.16/locale-preload.js",
+      "size_bytes": 330,
+      "sha256": "469384ad73ca9ee7ffbdd1ac8d1e7821f302c32ded6f6dd6d6192670faf092d2"
+    },
+    {
+      "path": "source/chromium-v0.3.16/locale.js",
+      "size_bytes": 33152,
+      "sha256": "98359b6f8b6d807ca778d42ffc0c15df19eb6535e77721c46de8b3d5929054ca"
+    },
+    {
+      "path": "source/chromium-v0.3.16/manifest.json",
+      "size_bytes": 1186,
+      "sha256": "6997cc8e80b54da5ba84878c7b02198ea123aff5beb15c4f944aff0c32794faf"
+    },
+    {
+      "path": "source/chromium-v0.3.16/math-engine.js",
+      "size_bytes": 32441,
+      "sha256": "446f10a3f78064f46709958fb39d1ab2503e3c5437ad05780cd5ee0a0fb5332d"
+    },
+    {
+      "path": "source/chromium-v0.3.16/popup.css",
+      "size_bytes": 4740,
+      "sha256": "f308aae2215e65c1165d8016beef741664b00ad7ddf18c31b8f5e58a9cf534c1"
+    },
+    {
+      "path": "source/chromium-v0.3.16/popup.html",
+      "size_bytes": 5084,
+      "sha256": "bf7515808ded4a9da58ce7888196d9afcf54c23da022f4cee6ba881c92ff16cb"
+    },
+    {
+      "path": "source/chromium-v0.3.16/print.html",
+      "size_bytes": 992,
+      "sha256": "3e631d422ab4814c7df1c7dca20db287968238c1d093170d8df14f829768e482"
+    },
+    {
+      "path": "source/chromium-v0.3.16/print.js",
+      "size_bytes": 6401,
+      "sha256": "4c28900a7dfba3afd319806dbe3bccd6be60967b441b534959b3b771c14b7f09"
+    },
+    {
+      "path": "source/chromium-v0.3.16/tests/chromium-manifest-v0.3.16.test.js",
+      "size_bytes": 1492,
+      "sha256": "f128eb6463438149132bd3b4a5bbd9e619be9dc6ee9659cf4c3f9df049edb4cc"
+    },
+    {
+      "path": "source/chromium-v0.3.16/tests/diagnostic-log-v0.3.16.test.js",
+      "size_bytes": 3130,
+      "sha256": "9eb80ce5a9642d5a34cbeebc1971485f742f2b7167e9ce46268ab34445d6a3c6"
+    },
+    {
+      "path": "source/chromium-v0.3.16/tests/download-filename-policy-v0.3.16.test.js",
+      "size_bytes": 2584,
+      "sha256": "f5fde678f4a09dcba2aab32edb51483e5af836fea85211c554fd028ebe96f7a7"
+    },
+    {
+      "path": "source/chromium-v0.3.16/tests/download-helper-v0.3.16.test.js",
+      "size_bytes": 3286,
+      "sha256": "e4e7c268334399b7d215eb0412cc783ad0406505db76eb286e91ab63d4aa94f0"
+    },
+    {
+      "path": "source/chromium-v0.3.16/tests/i18n-contract-v0.3.16.test.js",
+      "size_bytes": 4107,
+      "sha256": "0bcfd0e5b07480b1a4dd4e877aec523033a9f3f8261f155d71303e02c1b09df7"
+    },
+    {
+      "path": "source/chromium-v0.3.16/tests/locale-detection-v0.3.16.test.js",
+      "size_bytes": 5262,
+      "sha256": "8884121db9a78dc2252617e076f33cce6d9e55d4a86fdc72051c94c7ae11c3c0"
+    },
+    {
+      "path": "source/chromium-v0.3.16/tests/locale-platform-contract-v0.3.16.test.js",
+      "size_bytes": 1658,
+      "sha256": "18953a599f716b55b59c5129fbfd9068c19121e9ac3de6823e3ee8da722e7f80"
+    },
+    {
+      "path": "source/chromium-v0.3.16/tests/preview-link-portability-v0.3.16.test.js",
+      "size_bytes": 3397,
+      "sha256": "0402e187b1e3ed20a0612ee75d3e1df15aa8d45b3d19ff6cf1d891eae840374d"
+    },
+    {
+      "path": "source/chromium-v0.3.16/tests/ui-contract-v0.3.16.test.js",
+      "size_bytes": 9817,
+      "sha256": "5b54c916d8df7dc6be4ecd422e387bf3e29ff07a9e9126e6fad1f779b218abf3"
+    },
+    {
+      "path": "source/chromium-v0.3.16/tests/version-consistency-v0.3.16.test.js",
+      "size_bytes": 1526,
+      "sha256": "1bfdfd2fdba0850878dd70036c44e456c59ed57343aaddcefc09270a286bbc3c"
+    },
+    {
+      "path": "source/firefox-v0.3.15/CHANGELOG-BG.txt",
+      "size_bytes": 13757,
+      "sha256": "121a396783c731a087f1dc96b8d1689b700dcd784842527acf8a8ddbf821353c"
+    },
+    {
+      "path": "source/firefox-v0.3.15/CHANGELOG-EN.txt",
+      "size_bytes": 1967,
+      "sha256": "63992ccc5782cc2179d2083db10fd913050cf2e47572c15a511b8dcc58edcabd"
+    },
+    {
+      "path": "source/firefox-v0.3.15/LICENSE",
+      "size_bytes": 1093,
+      "sha256": "b84ddb2ad7b392997565bab769f8173dc98f68a4e5ca347499e2c2c7f552e7e2"
+    },
+    {
+      "path": "source/firefox-v0.3.15/README-BG.txt",
+      "size_bytes": 12371,
+      "sha256": "68289b04be53f2a96aceadf77044877886efba52602c14f3e3e7f9c2f5e897e6"
+    },
+    {
+      "path": "source/firefox-v0.3.15/README-EN.txt",
+      "size_bytes": 7382,
+      "sha256": "1ef2c306fe5684f77537aa4e3989da89c9910d194982b34f8aef783fa1229452"
+    },
+    {
+      "path": "source/firefox-v0.3.15/THIRD_PARTY_NOTICES.md",
+      "size_bytes": 1314,
+      "sha256": "22e674324b755b90323dacaaf740aae3e73b0a0716235c857d8dc7128b2525b7"
+    },
+    {
+      "path": "source/firefox-v0.3.15/_locales/bg/messages.json",
+      "size_bytes": 397,
+      "sha256": "66c7adf167cc6d8079493d1f1ff8e99e30ad5458d8cc2c561a1c4b2fc838d5b5"
+    },
+    {
+      "path": "source/firefox-v0.3.15/_locales/en/messages.json",
+      "size_bytes": 319,
+      "sha256": "f41187a00f898903f1f719466ab71cfd9e05342fdc7c088d3e5dbd155de21af3"
+    },
+    {
+      "path": "source/firefox-v0.3.15/build-meta.js",
+      "size_bytes": 137,
+      "sha256": "df1e80ad7176c66f7ae3fd6f625c143bb36151173f7de84f82688abef3d5462c"
+    },
+    {
+      "path": "source/firefox-v0.3.15/content.js",
+      "size_bytes": 47513,
+      "sha256": "1cf6c231c59c6784fc30652beacab5e08764d7ada7928d5ae80313384dcc03d8"
+    },
+    {
+      "path": "source/firefox-v0.3.15/docx.js",
+      "size_bytes": 64984,
+      "sha256": "9cabfc02330171287a75afad7c8ccb8c3ecb4131fe6020e8d60f1e5409a2937e"
+    },
+    {
+      "path": "source/firefox-v0.3.15/download.html",
+      "size_bytes": 1029,
+      "sha256": "917a67fdadd1aeefb418961034a1aac1ec85491743bd59ed66e175c081954414"
+    },
+    {
+      "path": "source/firefox-v0.3.15/download.js",
+      "size_bytes": 6178,
+      "sha256": "f53a324aa0bcee7a40019477dd6ee3b634d1771644953729c315844e736bae96"
+    },
+    {
+      "path": "source/firefox-v0.3.15/export.js",
+      "size_bytes": 38785,
+      "sha256": "ba63a7e57af45832e9abd1617bb215ce0b44031f3c8f7813978dea7cdbcb3d30"
+    },
+    {
+      "path": "source/firefox-v0.3.15/icons/icon-128.png",
+      "size_bytes": 17572,
+      "sha256": "e26e13cb7bf15cfe96d8f707ac51b7e55fd59fb223d670e5ef856388aa50d81c"
+    },
+    {
+      "path": "source/firefox-v0.3.15/icons/icon-16.png",
+      "size_bytes": 728,
+      "sha256": "af52009169b5bec65c5be05f80697a614e90a2ab405c3b50a16408d58a5fdf03"
+    },
+    {
+      "path": "source/firefox-v0.3.15/icons/icon-32.png",
+      "size_bytes": 2138,
+      "sha256": "0191b076105d6348677715e916151394983ee28d89b6ee546e7db02bcb485f85"
+    },
+    {
+      "path": "source/firefox-v0.3.15/icons/icon-48.png",
+      "size_bytes": 3941,
+      "sha256": "ed8ff3068b6be936ca26aed270babaf1febe148d7d250d11be2f32a61dfdb0d6"
+    },
+    {
+      "path": "source/firefox-v0.3.15/icons/icon-96.png",
+      "size_bytes": 11276,
+      "sha256": "94cf342f9a965fb807dd31c1a0011932876a88388b0805d68ec1e49c2ea3049f"
+    },
+    {
+      "path": "source/firefox-v0.3.15/locale-preload.js",
+      "size_bytes": 330,
+      "sha256": "469384ad73ca9ee7ffbdd1ac8d1e7821f302c32ded6f6dd6d6192670faf092d2"
+    },
+    {
+      "path": "source/firefox-v0.3.15/locale.js",
+      "size_bytes": 32192,
+      "sha256": "e9814002ab3a7aec07519809cf9861d3623c03f6fce1d1d1539b7d7cf3d1f01e"
+    },
+    {
+      "path": "source/firefox-v0.3.15/manifest.json",
+      "size_bytes": 1307,
+      "sha256": "5c1d1bf5afcf9c1080ad1a2a2906e90aa76378057a973f12a658d787deb5d1b5"
+    },
+    {
+      "path": "source/firefox-v0.3.15/math-engine.js",
+      "size_bytes": 32441,
+      "sha256": "446f10a3f78064f46709958fb39d1ab2503e3c5437ad05780cd5ee0a0fb5332d"
+    },
+    {
+      "path": "source/firefox-v0.3.15/popup.css",
+      "size_bytes": 4740,
+      "sha256": "f308aae2215e65c1165d8016beef741664b00ad7ddf18c31b8f5e58a9cf534c1"
+    },
+    {
+      "path": "source/firefox-v0.3.15/popup.html",
+      "size_bytes": 5084,
+      "sha256": "2aa7a7f22f6d9fe1615ea7cd8e76354cafb3cb1c8c997bbefda512e026d1c916"
+    },
+    {
+      "path": "source/firefox-v0.3.15/print.html",
+      "size_bytes": 992,
+      "sha256": "3e631d422ab4814c7df1c7dca20db287968238c1d093170d8df14f829768e482"
+    },
+    {
+      "path": "source/firefox-v0.3.15/print.js",
+      "size_bytes": 6401,
+      "sha256": "4c28900a7dfba3afd319806dbe3bccd6be60967b441b534959b3b771c14b7f09"
+    },
+    {
+      "path": "source/firefox-v0.3.15/tests/diagnostic-log-v0.3.15.test.js",
+      "size_bytes": 3130,
+      "sha256": "a8be09c536faa82f0ce7fa18e2c4546ec413d1ead57bad0dcf99cef002bfe5e3"
+    },
+    {
+      "path": "source/firefox-v0.3.15/tests/download-filename-policy-v0.3.15.test.js",
+      "size_bytes": 2584,
+      "sha256": "f4939661944f92acf8affe172fe67f5bcf7d776652a2641b2973b03faadb805c"
+    },
+    {
+      "path": "source/firefox-v0.3.15/tests/download-helper-v0.3.15.test.js",
+      "size_bytes": 3281,
+      "sha256": "c1fe589b76ff95d1bc887472eaeb826eb4b673e746270518ab59c94674639695"
+    },
+    {
+      "path": "source/firefox-v0.3.15/tests/i18n-contract-v0.3.15.test.js",
+      "size_bytes": 4107,
+      "sha256": "9d1f807a0dc83f1adf58827b3d3e8af6df11e64c2920a71f1f610882d1004b50"
+    },
+    {
+      "path": "source/firefox-v0.3.15/tests/locale-detection-v0.3.15.test.js",
+      "size_bytes": 3959,
+      "sha256": "b177cfb688a3206b1b6e2c81d8a9767894aeb3b2faa317c05feac280a4d8cedf"
+    },
+    {
+      "path": "source/firefox-v0.3.15/tests/locale-platform-contract-v0.3.15.test.js",
+      "size_bytes": 1228,
+      "sha256": "1c35b182a27cb846f35f6fbc3f11ab6b6fb5a8828ec298bf54b3a95cbecf7bfc"
+    },
+    {
+      "path": "source/firefox-v0.3.15/tests/preview-navigation-v0.3.15.test.js",
+      "size_bytes": 4368,
+      "sha256": "01369dae97a3691d0967002ec224b580218c67e2117bebb8ef96f21884b09595"
+    },
+    {
+      "path": "source/firefox-v0.3.15/tests/ui-contract-v0.3.15.test.js",
+      "size_bytes": 9817,
+      "sha256": "d1d1e4f4d4fc1cee1d2a2d72b5eee1ef3d727bc8789ac2a0e703e3a183249749"
+    },
+    {
+      "path": "source/firefox-v0.3.15/tests/version-consistency-v0.3.15.test.js",
+      "size_bytes": 1526,
+      "sha256": "8a92ffe867c090fa9fd923a2eeb7f775541a2a660aed5c573aff651348c0db5f"
+    }
+  ]
+}

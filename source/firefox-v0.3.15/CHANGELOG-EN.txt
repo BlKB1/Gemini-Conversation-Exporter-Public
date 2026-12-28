@@ -1,0 +1,16 @@
+Gemini Conversation Exporter v0.3.15 — browser UI locale and canonical filenames
+- Both Firefox and Chromium select BG/EN from the actual browser UI locale using browser.i18n/chrome.i18n.getUILanguage().
+- navigator.language and navigator.languages[0] are fallback sources; getAcceptLanguages() does not override the browser UI locale.
+- HTML and DOCX downloads use conflictAction=overwrite to preserve the exact names gemini-conversation-export.html and gemini-conversation-export.docx instead of allowing the browser to append (1) on a reported conflict.
+- Save As remains enabled. If a file with the same name already exists in the selected destination, it may be replaced; rename the older file first if you need to keep it.
+- Diagnostic JSON files retain timestamped names and conflictAction=uniquify.
+- The PDF pipeline, HTML/DOCX content, Preview navigation, Google account route and DOCX/OMML mechanisms are unchanged.
+
+Gemini Conversation Exporter v0.3.13 — automatic BG/EN for both browser build targets
+- Added a shared locale engine for Firefox and Chromium. The locale comes first from navigator.language (the browser primary preferred language); browser.i18n.getUILanguage() / chrome.i18n.getUILanguage() is the fallback.
+- `bg` / `bg-*` / `bg_BG` selects Bulgarian; `en` / `en-*` selects English; all other languages fall back to English.
+- Localized the popup, helper download/print pages, capture/export statuses, Preview navigation notices, accessibility alt/aria labels, diagnostic labels, and DOCX fallback text.
+- Exported HTML receives `lang=bg` or `lang=en`; DOCX uses `bg-BG` or `en-US`; PDF inherits the language from its HTML source.
+- Diagnostic JSON includes `environment.uiLocale`, the selected language source, and safe language identifiers. No manual switch or persistent override was added.
+- Export-format and Preview-navigation behavior is intended to remain unchanged; existing regression tests run alongside new locale tests.
+

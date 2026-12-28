@@ -1,0 +1,11 @@
+{
+  "extensionName": {
+    "message": "Gemini Conversation Exporter"
+  },
+  "extensionDescription": {
+    "message": "Експортира Gemini разговори в самостоятелен HTML, PDF и редактируем DOCX с връзки към оригиналния разговор и открития HTML Preview."
+  },
+  "actionTitle": {
+    "message": "Gemini Exporter"
+  }
+}
